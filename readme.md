@@ -2,6 +2,8 @@
 <img src="resources/bear.png" width = "400">
 </p>
 
+This code has been moved to https://github.com/RustCrypto/elliptic-curves/tree/master/ed448-goldilocks
+
 
 THIS CODE HAS NOT BEEN AUDITED OR REVIEWED. USE AT YOUR OWN RISK.
 
